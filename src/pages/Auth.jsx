@@ -69,8 +69,8 @@ export default function Auth (){
 
                     <div className="auth-switch">
                         {mode === "signup" 
-                        ?  <p >Already have an account?  <span className="auth-link" onClick={() => setMode("login")}>Login</span></p> 
-                        :  <p >Dont have an account?  <span className="auth-link" onClick={() => setMode("signup")}>Sing up</span></p> 
+                        ?  <p >Already have an account?  <button className="auth-link" onClick={() => setMode("login")}>Login</button></p> 
+                        :  <p >Dont have an account?  <button className="auth-link" onClick={() => setMode("signup")}>Sing up</button></p> 
                         }
                     </div>
                 </div>
